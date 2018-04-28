@@ -1,5 +1,3 @@
-## Adding Blocks
-
 Type **minetem** and add your arguments:
 - compile <souce-json\> <dest-folder\> - compile source json
 - debug - use debug mode (get debug information)
