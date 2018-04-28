@@ -1,0 +1,1 @@
+The compiling with minetem is very easy: `minetem compile <source-json\> <dest\>`.
