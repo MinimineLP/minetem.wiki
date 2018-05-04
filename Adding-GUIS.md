@@ -13,3 +13,5 @@ The creating of an Inventory is nearly the same as the [creating of a block](htt
 ```
 /setblock ~ ~ ~ minecraft:chest{Items:[{Slot:0b,id:"minecraft:diamond_shovel",Count:1b,tag:{Unbreakable:1b,Damage:1}}]} replace
 ```
+
+Info: You can also define a parent, if for you 1562 blocks aren't enough for you. It works like the parent on items.
