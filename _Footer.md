@@ -1,0 +1,1 @@
+&copy; Minimine 201
