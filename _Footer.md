@@ -1,1 +1,1 @@
-&copy; Minimine 201
+&copy; Minimine 2018
